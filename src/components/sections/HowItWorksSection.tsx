@@ -1,26 +1,26 @@
 import { motion } from "framer-motion";
-import { Search, Lightbulb, Rocket, TrendingUp } from "lucide-react";
+import { Search, Code, Rocket, TrendingUp } from "lucide-react";
 
 const steps = [
   {
     icon: Search,
-    title: "Discover",
-    description: "We audit your workflows, identify bottlenecks, and map opportunities for AI-powered automation.",
+    title: "Strategy",
+    description: "We analyze your idea, workflows, goals, and technical requirements to create a clear execution roadmap.",
   },
   {
-    icon: Lightbulb,
+    icon: Code,
     title: "Build",
-    description: "Our team designs and develops custom AI solutions tailored precisely to your business needs.",
+    description: "Our team designs and develops your MVP, AI system, or automation stack using scalable modern technologies.",
   },
   {
     icon: Rocket,
-    title: "Automate",
-    description: "We deploy, integrate, and rigorously test your automations to ensure seamless operation.",
+    title: "Launch",
+    description: "We deploy, test, optimize, and integrate everything into your business operations.",
   },
   {
     icon: TrendingUp,
     title: "Scale",
-    description: "Continuous monitoring, optimization, and expansion to grow with your business goals.",
+    description: "After launch, we help improve, automate, and scale your systems based on real user feedback and business growth.",
   },
 ];
 
@@ -44,8 +44,8 @@ export const HowItWorksSection = () => {
             transition={{ delay: 0.1 }}
             className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6"
           >
-            From Discovery to{" "}
-            <span className="gradient-text">Scale</span>
+            From Idea to{" "}
+            <span className="gradient-text">Launch in Weeks</span>
           </motion.h2>
         </div>
 

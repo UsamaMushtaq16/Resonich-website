@@ -54,7 +54,7 @@ export const Footer = () => {
               />
             </div>
             <p className="text-muted-foreground text-sm mb-6 leading-relaxed">
-              AI-powered automation solutions for modern businesses. 8+ years of experience.
+              AI-powered SaaS MVPs, automation systems, and scalable digital products for modern businesses.
             </p>  
             <div className="flex gap-3">
               {socialLinks.map(({ href, label, icon: Icon }) => (
@@ -116,7 +116,7 @@ export const Footer = () => {
               {[
                 { icon: Mail, text: "info@resonich.com" },
                 { icon: Phone, text: "+92 320 9472753" },
-                { icon: MapPin, text: "Valncia D Block, Lahore, Pakistan" },
+                { icon: MapPin, text: "Valencia D Block, Lahore, Pakistan" },
               ].map(({ icon: Icon, text }) => (
                 <li key={text} className="flex items-center gap-2 text-muted-foreground text-sm">
                   <Icon className="w-3.5 h-3.5" />

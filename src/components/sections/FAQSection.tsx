@@ -8,24 +8,24 @@ import {
 
 const faqs = [
   {
-    question: "What exactly does Resonich do?",
-    answer: "Resonich is an AI automation agency that helps businesses streamline operations through intelligent automation. We combine cutting-edge AI with human expertise to create custom workflows, integrate your tech stack, and provide ongoing support.",
+    question: "What types of MVPs do you build?",
+    answer: "AI SaaS products, internal tools, marketplaces, automation platforms, dashboards, and custom business systems.",
   },
   {
-    question: "How long does implementation take?",
-    answer: "Simple integrations can be done within a week, while comprehensive automation systems typically take 2-4 weeks. During our discovery call, we'll provide a detailed timeline specific to your needs.",
+    question: "How fast can you launch an MVP?",
+    answer: "Most MVPs are delivered within 3–4 weeks depending on scope and features.",
   },
   {
-    question: "Do I need technical knowledge?",
-    answer: "Not at all. We handle all the technical complexity. We'll set up, maintain, and optimize your automations, and provide training so your team feels comfortable with the new systems.",
+    question: "Do you work with non-technical founders?",
+    answer: "Yes. We handle strategy, development, deployment, and technical guidance end-to-end.",
   },
   {
-    question: "Can you integrate with our existing tools?",
-    answer: "Absolutely. We specialize in integrating a wide range of tools — Salesforce, HubSpot, Slack, Shopify, and custom software. We can create seamless connections across your entire tech stack.",
+    question: "Can you improve existing SaaS products?",
+    answer: "Absolutely. We help optimize, automate, redesign, and scale existing systems.",
   },
   {
-    question: "Is there a minimum contract period?",
-    answer: "Our standard plans are month-to-month with no long-term commitment. We offer discounted rates for annual commitments. If you're not satisfied within the first 30 days, we'll make it right or offer a refund.",
+    question: "Do you provide ongoing support?",
+    answer: "Yes. We offer maintenance, scaling, automation upgrades, and long-term technical support.",
   },
 ];
 

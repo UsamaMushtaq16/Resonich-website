@@ -3,22 +3,22 @@ import { Star, Quote } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Sarah Mitchell",
-    role: "COO, TechFlow Solutions",
-    initials: "SM",
-    content: "Resonich transformed our entire operation. Their AI automation reduced our data entry time by 75% and eliminated countless human errors. The ROI was visible within the first month.",
+    name: "SaaS Founder",
+    role: "SaaS Founder",
+    initials: "SF",
+    content: "Resonich helped us launch our SaaS MVP in under a month. The speed, communication, and execution were far beyond what we experienced with previous agencies.",
   },
   {
-    name: "Michael Chen",
-    role: "Marketing Director, GrowthLab",
-    initials: "MC",
-    content: "Their marketing tech support is exceptional. They integrated our CRM, email platform, and analytics into one seamless workflow. Campaign efficiency improved dramatically.",
+    name: "Operations Manager",
+    role: "Operations Manager",
+    initials: "OM",
+    content: "Their automation systems replaced hours of manual operational work every week. Huge efficiency boost for our team.",
   },
   {
-    name: "Emily Rodriguez",
-    role: "Founder & CEO, InnovateCo",
-    initials: "ER",
-    content: "What sets Resonich apart is their human touch. They didn't just implement AI — they trained our team, provided ongoing support, and genuinely cared about our success.",
+    name: "Startup Founder",
+    role: "Startup Founder",
+    initials: "SF",
+    content: "What stood out was their ability to understand business goals — not just build features.",
   },
 ];
 
@@ -42,8 +42,8 @@ export const TestimonialsSection = () => {
             transition={{ delay: 0.1 }}
             className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6"
           >
-            Trusted by Industry{" "}
-            <span className="gradient-text">Leaders</span>
+            Trusted by Growing{" "}
+            <span className="gradient-text">Businesses</span>
           </motion.h2>
         </div>
 

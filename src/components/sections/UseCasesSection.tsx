@@ -1,38 +1,38 @@
 import { motion } from "framer-motion";
-import { TrendingUp, Headphones, Settings, Megaphone, ArrowRight } from "lucide-react";
+import { TrendingUp, Headphones, Settings, Users, ArrowRight, CircleCheck } from "lucide-react";
 
 const useCases = [
   {
     icon: TrendingUp,
-    category: "Sales",
-    title: "Automate Lead Qualification",
-    problem: "Sales reps wasting 60% of time on unqualified leads",
-    solution: "AI agents score, qualify, and route leads instantly — reps only talk to hot prospects",
-    metric: "3x faster pipeline velocity",
-  },
-  {
-    icon: Headphones,
-    category: "Support",
-    title: "24/7 Intelligent Support",
-    problem: "Tickets piling up, slow response times, burned-out agents",
-    solution: "AI chatbots resolve 80% of tier-1 tickets, escalating complex issues to humans",
-    metric: "80% reduction in response time",
+    category: "SaaS Founders",
+    title: "Launch & Validate MVPs Faster",
+    problem: "Founders spending 6–12 months and huge budgets building MVPs before validating demand.",
+    solution: "We build lean AI SaaS MVPs fast so founders can test, launch, pitch, and iterate quickly.",
+    benefit: "Faster go-to-market",
   },
   {
     icon: Settings,
-    category: "Operations",
-    title: "End-to-End Process Automation",
-    problem: "Manual data entry across disconnected systems",
-    solution: "Automated workflows sync data across your entire stack in real-time",
-    metric: "30+ hours saved per week",
+    category: "SMB Automation",
+    title: "Automate Repetitive Operations",
+    problem: "Teams wasting hours every week on repetitive operational tasks.",
+    solution: "AI automation systems that handle workflows, reporting, lead management, and internal operations automatically.",
+    benefit: "Save 20+ hours weekly",
   },
   {
-    icon: Megaphone,
-    category: "Marketing",
-    title: "Smart Campaign Automation",
-    problem: "Generic campaigns with low engagement and poor ROI",
-    solution: "AI-driven personalization, timing optimization, and automated A/B testing",
-    metric: "2.5x higher conversion rate",
+    icon: Headphones,
+    category: "Customer Support",
+    title: "24/7 Intelligent Support",
+    problem: "Slow support response times and overloaded teams.",
+    solution: "AI chatbots and support systems that resolve common queries instantly and escalate complex issues when needed.",
+    benefit: "24/7 automated support",
+  },
+  {
+    icon: Users,
+    category: "Lead Generation",
+    title: "Capture & Convert More Leads",
+    problem: "Leads getting lost due to slow follow-ups and disconnected systems.",
+    solution: "Automated lead capture, qualification, CRM updates, and outreach workflows powered by AI.",
+    benefit: "Faster response, more conversions",
   },
 ];
 
@@ -56,8 +56,8 @@ export const UseCasesSection = () => {
             transition={{ delay: 0.1 }}
             className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6"
           >
-            Real Problems,{" "}
-            <span className="gradient-text">AI Solutions</span>
+            Real Problems.{" "}
+            <span className="gradient-text">Practical AI Solutions.</span>
           </motion.h2>
         </div>
 
@@ -95,9 +95,9 @@ export const UseCasesSection = () => {
                 </div>
               </div>
 
-              <div className="flex items-center justify-between pt-4 border-t border-border/50">
-                <span className="font-display font-bold text-accent">{uc.metric}</span>
-                <ArrowRight className="w-5 h-5 text-muted-foreground group-hover:text-accent group-hover:translate-x-1 transition-all duration-300" />
+              <div className="flex items-center gap-2 pt-4 border-t border-border/50">
+                <CircleCheck className="w-4 h-4 text-accent" />
+                <span className="font-display font-semibold text-accent text-sm">{uc.benefit}</span>
               </div>
             </motion.div>
           ))}

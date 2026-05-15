@@ -1,26 +1,26 @@
 import { motion } from "framer-motion";
-import { Zap, Layers, Target, Shield } from "lucide-react";
+import { Zap, Target, Layers, HeartHandshake } from "lucide-react";
 
 const differentiators = [
   {
     icon: Zap,
-    title: "Faster Implementation",
-    description: "Go live in weeks, not months. Our proven frameworks and templates accelerate delivery without sacrificing quality.",
-  },
-  {
-    icon: Layers,
-    title: "Custom-Built AI Systems",
-    description: "No cookie-cutter solutions. Every automation is designed specifically for your unique business processes and goals.",
+    title: "Faster MVP Delivery",
+    description: "Launch production-ready MVPs in 3–4 weeks instead of waiting months with traditional agencies.",
   },
   {
     icon: Target,
-    title: "ROI-Focused Automation",
-    description: "We measure success in dollars saved and revenue generated — not just tasks automated. Clear metrics from day one.",
+    title: "Business-First Development",
+    description: "Every feature is built around validation, revenue, automation, and operational efficiency.",
   },
   {
-    icon: Shield,
-    title: "Scalable & Secure",
-    description: "Enterprise-grade security and infrastructure designed to grow from startup scale to millions of operations.",
+    icon: Layers,
+    title: "Scalable Systems",
+    description: "We build clean, scalable architectures designed to grow with your users and business.",
+  },
+  {
+    icon: HeartHandshake,
+    title: "Long-Term Partnership",
+    description: "From MVP to scaling phase, we stay involved to improve systems and support growth.",
   },
 ];
 
@@ -39,20 +39,13 @@ export const WhyUsSection = () => {
               Why Resonich
             </span>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-              Built Different,{" "}
-              <span className="gradient-text">Built Better</span>
+              Built for Speed,{" "}
+              <span className="gradient-text">Built for Results</span>
             </h2>
             <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
-              With 8+ years of experience and 500+ successful projects, we've refined our approach to deliver maximum impact with minimum friction.
+              We help businesses move faster without sacrificing quality. No bloated timelines. No unnecessary complexity. Just scalable AI solutions focused on business outcomes.
             </p>
 
-            <div className="p-6 soft-card">
-              <p className="text-foreground font-medium italic leading-relaxed">
-                "Our mission is to simplify the complex, automate the mundane, and
-                empower every business to focus on what they do best."
-              </p>
-              <p className="text-accent font-semibold mt-3 text-sm">— The Resonich Team</p>
-            </div>
           </motion.div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">

@@ -32,12 +32,11 @@ export const ContactSection = () => {
               Get In Touch
             </span>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-              Let's Build Something{" "}
-              <span className="gradient-text">Amazing</span>
+              Let's Build Your Next{" "}
+              <span className="gradient-text">AI Product</span>
             </h2>
             <p className="text-muted-foreground text-lg mb-10 leading-relaxed">
-              Ready to transform your business with AI automation?
-              Reach out and let's discuss how we can streamline your operations.
+              Ready to launch your MVP or automate your business operations?
             </p>
 
             <div className="space-y-5 mb-10">
@@ -69,7 +68,7 @@ export const ContactSection = () => {
           >
             <form onSubmit={handleSubmit} className="soft-card p-8">
               <h3 className="font-display font-bold text-xl text-foreground mb-6">
-                Send us a message
+                Tell us about your project
               </h3>
               <div className="space-y-5">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -105,7 +104,7 @@ export const ContactSection = () => {
                 <div>
                   <label className="block text-sm font-medium text-foreground mb-2">Message</label>
                   <Textarea
-                    placeholder="Tell us about your automation needs..."
+                    placeholder="Tell us about your SaaS idea, automation needs, or business goals."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     className="min-h-[130px] resize-none bg-secondary/50 border-border focus:border-accent"

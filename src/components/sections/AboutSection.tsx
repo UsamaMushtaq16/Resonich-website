@@ -4,9 +4,9 @@ import { Users, Award, Clock, Target, ChevronLeft, ChevronRight } from "lucide-r
 
 const highlights = [
   { icon: Users, value: "50+", label: "Team Members" },
-  { icon: Award, value: "8+", label: "Years" },
-  { icon: Clock, value: "24/7", label: "Support" },
-  { icon: Target, value: "500+", label: "Projects" },
+  { icon: Award, value: "8+", label: "Years Experience" },
+  { icon: Target, value: "500+", label: "Projects Delivered" },
+  { icon: Clock, value: "Global", label: "Clients" },
 ];
 
 const teamMembers = [
@@ -52,20 +52,18 @@ export const AboutSection = () => {
               About Resonich
             </span>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-              Where AI Meets{" "}
-              <span className="gradient-text">Human Expertise</span>
+              About{" "}
+              <span className="gradient-text">Resonich</span>
             </h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                Founded in 2015, Resonich emerged from a simple belief: automation should empower,
-                not replace, human potential. After years of witnessing businesses struggle with
-                fragmented tools and manual processes, we built a company to bridge the gap between
-                cutting-edge AI and practical business needs.
+                Resonich helps founders and businesses build AI-powered digital products without the delays and overhead of traditional development agencies.
               </p>
               <p>
-                Today, we're a team of 50+ AI specialists, integration experts, and dedicated
-                support professionals who share one mission — making sophisticated automation
-                accessible to businesses of all sizes.
+                We specialize in rapid MVP development, AI automation systems, SaaS platforms, and operational tools designed to solve real business problems.
+              </p>
+              <p>
+                Our goal is simple: Help businesses launch faster, automate smarter, and scale efficiently.
               </p>
             </div>
           </motion.div>

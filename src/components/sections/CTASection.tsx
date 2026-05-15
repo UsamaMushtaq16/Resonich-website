@@ -27,7 +27,7 @@ export const CTASection = () => {
           >
             <Sparkles className="w-4 h-4 text-accent" />
             <span className="text-muted-foreground text-sm font-medium">
-              Ready to Transform Your Business?
+              Ready to Launch Faster?
             </span>
           </motion.div>
 
@@ -38,8 +38,8 @@ export const CTASection = () => {
             transition={{ delay: 0.1 }}
             className="font-display text-3xl md:text-4xl lg:text-6xl font-bold text-foreground mb-6"
           >
-            Start Your Automation{" "}
-            <span className="gradient-text">Journey Today</span>
+            Launch Faster with AI-Powered{" "}
+            <span className="gradient-text">Development</span>
           </motion.h2>
 
           <motion.p
@@ -49,8 +49,7 @@ export const CTASection = () => {
             transition={{ delay: 0.2 }}
             className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10"
           >
-            Join 500+ businesses that have transformed their operations.
-            Get started with a free consultation — no commitment required.
+            Whether you're validating a SaaS idea or automating business operations, Resonich helps you move from idea to execution fast.
           </motion.p>
 
           <motion.div
@@ -61,7 +60,7 @@ export const CTASection = () => {
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
             <Button variant="glow" size="xl" className="group" onClick={(e) => { e.preventDefault(); setIsCalendlyOpen(true); }}>
-              Schedule Free Consultation
+              Book Free Consultation
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Button>
             <Button variant="heroOutline" size="xl">
@@ -76,7 +75,7 @@ export const CTASection = () => {
             transition={{ delay: 0.4 }}
             className="text-muted-foreground/50 text-sm mt-8"
           >
-            ✓ No credit card required &nbsp;&nbsp; ✓ 30-day guarantee &nbsp;&nbsp; ✓ Cancel anytime
+            ✓ Fast Delivery &nbsp;&nbsp; ✓ Scalable Systems &nbsp;&nbsp; ✓ Founder-Friendly Process
           </motion.p>
         </div>
       </div>
