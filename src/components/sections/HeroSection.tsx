@@ -14,10 +14,26 @@ const stats = [
 ];
 
 const floatingBadges = [
-  { text: "AI-Powered", x: "10%", y: "25%", delay: 0 },
-  { text: "3-4 Week Delivery", x: "85%", y: "35%", delay: 0.3 },
-  { text: "500+ Projects", x: "8%", y: "70%", delay: 0.6 },
-  { text: "24/7 Support", x: "82%", y: "75%", delay: 0.9 },
+  {
+    text: "AI-Powered", delay: 0,
+    from: { left: "110%", top: "-5%" },
+    to: { left: "-20%", top: "105%" },
+  },
+  {
+    text: "3-4 Week Delivery", delay: 0.3,
+    from: { left: "-20%", top: "110%" },
+    to: { left: "110%", top: "-10%" },
+  },
+  {
+    text: "500+ Projects", delay: 0.6,
+    from: { left: "110%", top: "50%" },
+    to: { left: "-20%", top: "50%" },
+  },
+  {
+    text: "24/7 Support", delay: 0.9,
+    from: { left: "50%", top: "-10%" },
+    to: { left: "50%", top: "110%" },
+  },
 ];
 
 function AnimatedCounter({ value, suffix }: { value: string; suffix: string }) {
@@ -112,15 +128,32 @@ export const HeroSection = () => {
         style={{ background: "radial-gradient(circle, rgba(200,52,140,0.1), transparent 70%)" }}
       />
 
-      {/* Floating badges */}
+      {/* Floating badges — multi-directional */}
       {floatingBadges.map((badge) => (
         <motion.div
           key={badge.text}
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 2 + badge.delay, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-          className="absolute z-[2] hidden xl:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/60 backdrop-blur-xl border border-[#e4e4f0] shadow-sm"
-          style={{ left: badge.x, top: badge.y }}
+          initial={{ opacity: 0, left: badge.from.left, top: badge.from.top }}
+          animate={{
+            opacity: 1,
+            left: badge.to.left,
+            top: badge.to.top,
+          }}
+          transition={{
+            opacity: { delay: 2 + badge.delay, duration: 0.6 },
+            left: {
+              delay: 2.6 + badge.delay * 8,
+              duration: 30,
+              ease: "linear",
+              repeat: Infinity,
+            },
+            top: {
+              delay: 2.6 + badge.delay * 8,
+              duration: 30,
+              ease: "linear",
+              repeat: Infinity,
+            },
+          }}
+          className="absolute z-[2] hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/60 backdrop-blur-xl border border-[#e4e4f0] shadow-sm"
         >
           <Sparkles className="w-3 h-3 text-[#4B2B8E]" />
           <span className="text-[10px] font-semibold text-[#4B2B8E] tracking-wide">{badge.text}</span>
